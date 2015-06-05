@@ -1,4 +1,4 @@
-*** ConsoleSbig ***
+*** ConsoleSbig
 Main features:
 
 -) [[ Temperature Control ]]
